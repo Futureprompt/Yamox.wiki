@@ -13,7 +13,7 @@ o "Hello World!";
 This is also true for basic string formatting using `%`. For example:
 ``` Yamox
 Name = "John";
-o "Hello there, %s" % s;
+o "Hello there, %s" % Name;
 ```
 And also for concatenation:
 ``` Yamox
